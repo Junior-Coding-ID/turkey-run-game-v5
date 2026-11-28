@@ -1,0 +1,7 @@
+html, body { margin: 0; padding: 0; background: #1E120C; }
+body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+  font-family: Georgia, 'Times New Roman', serif; }
+#wrap { text-align: center; }
+#game { display: block; width: min(1280px, 100vw); height: auto; background: #2A1810;
+  border: 3px solid #D99B38; }
+#hint { color: #FFF3D6; font-size: 14px; margin: 8px 0 0; }
